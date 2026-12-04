@@ -35,6 +35,7 @@ def test_ciclo():
     )
     errores = validar(p)
     assert errores[0].startswith("Ciclo")
+    assert 1 == 2
 
 def test_reduccion_mayor_que_la_duracion():
     p = proyecto(Actividad(id="A", duracion=3, reduccion_max=5))
