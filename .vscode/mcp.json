@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "siq_proyecto": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "siq-proyecto-servidor"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
